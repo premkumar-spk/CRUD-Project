@@ -28,7 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
-            this.components = new System.ComponentModel.Container(); //
+            this.components = new System.ComponentModel.Container();
             this.backgroundWorker1 = new System.ComponentModel.BackgroundWorker();
             this.RegDate = new System.Windows.Forms.Label();
             this.Name = new System.Windows.Forms.Label();
@@ -293,9 +293,9 @@
             this.btnRegister.BackColor = System.Drawing.Color.Black;
             this.btnRegister.Font = new System.Drawing.Font("Times New Roman", 14.25F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnRegister.ForeColor = System.Drawing.Color.White;
-            this.btnRegister.Location = new System.Drawing.Point(615, 514);
+            this.btnRegister.Location = new System.Drawing.Point(604, 496);
             this.btnRegister.Name = "btnRegister";
-            this.btnRegister.Size = new System.Drawing.Size(91, 29);
+            this.btnRegister.Size = new System.Drawing.Size(102, 43);
             this.btnRegister.TabIndex = 23;
             this.btnRegister.Text = "Sign Up";
             this.btnRegister.UseVisualStyleBackColor = false;
